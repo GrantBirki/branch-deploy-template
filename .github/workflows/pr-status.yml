@@ -42,7 +42,7 @@ jobs:
           mode: audit
 
       - name: reconcile branch-deploy state
-        uses: GrantBirki/pr-status@288da82caa6983f9d2d642b49666ab0bdb5d36ab # pin@main
+        uses: GrantBirki/pr-status@fea660b50b3a756f651b56e969adc72488adab6c # pin@main
         with:
           mode: branch-deploy
           transition: ${{ inputs.transition }}
