@@ -20,7 +20,7 @@ jobs:
 
     steps:
       - name: fence
-        uses: openai/fence@18976ccaadd8b5f75a4cd02c9a5a7bd9d565db9b # pin@v0.18.0
+        uses: openai/fence@fa69ef17b95e88d026d46a6a4f5428c375095cfc # pin@v0.18.1
         with:
           mode: audit
 
